@@ -1,0 +1,115 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #f5f5dc, #ffe8c5);
+    flex-direction: column;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 40px;
+}
+
+/* Botón principal */
+.boton {
+    background-color: #BBC863;
+    color: white;
+    font-size: 18px;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+    margin-top: 20px;
+}
+
+.boton:hover {
+    background-color: #021553;
+    transform: scale(1.1);
+}
+
+h1 {
+    color: #021553;
+    font-size: 2.5em;
+    text-shadow: 2px 2px #BBC863;
+}
+
+h2 {
+    color: green;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 40px;
+}
+
+p {
+    color: rgb(31, 31, 31);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+}
+
+/* Tarjeta de presentación */
+.tarjeta {
+    width: 350px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.4);
+    transition: box-shadow 0.4s ease;
+    margin-top: 20px;
+}
+
+.tarjeta:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Menú desplegable */
+.Menú {
+    margin-top: 20px;
+}
+
+.Menú button {
+    background-color: #021553;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.Menú button:hover {
+    background-color: #BBC863;
+    color: #021553;
+}
+
+.submenu {
+    max-height: 0;
+    overflow: hidden;
+    background-color: #e1f5fe;
+    transition: max-height 0.5s ease;
+    border-radius: 10px;
+    margin-top: 5px;
+    padding: 0;
+}
+
+.Menú:hover .submenu {
+    max-height: 150px;
+    padding: 10px 0;
+}
+
+.submenu a {
+    color: #021553;
+    text-decoration: none;
+    display: block;
+    padding: 8px 0;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.submenu a:hover {
+    color: #BBC863;
+}
+
+img {
+    width: 120px;
+    margin-top: 10px;
+}
